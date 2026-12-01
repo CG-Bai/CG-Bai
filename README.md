@@ -26,7 +26,7 @@
   <tr>
     <td width="50%" valign="top">
       <p>
-        <a href="https://github.com/CG-Bai/FXSearch-AE"><strong>⚡ FXSearch-AE</strong></a>
+        <a href="https://github.com/CG-Bai/FXSearch-AE"><strong>FXSearch-AE</strong></a>
         &nbsp;
         <img src="https://img.shields.io/badge/Rust-AEGP%20Native-F97316?style=flat&logo=rust&logoColor=white" alt="Rust AEGP" align="absmiddle" />
       </p>
@@ -39,7 +39,7 @@
     </td>
     <td width="50%" valign="top">
       <p>
-        <a href="https://github.com/CG-Bai/c4d-marking-menu"><strong>🧭 c4d-marking-menu</strong></a>
+        <a href="https://github.com/CG-Bai/c4d-marking-menu"><strong>c4d-marking-menu</strong></a>
         &nbsp;
         <img src="https://img.shields.io/badge/C++-C4D%20SDK-3B82F6?style=flat&logo=cplusplus&logoColor=white" alt="C++ C4D" align="absmiddle" />
       </p>
@@ -54,7 +54,7 @@
   <tr>
     <td width="50%" valign="top">
       <p>
-        <a href="https://github.com/CG-Bai/AE-CopyTransformMarker-CEP"><strong>🎯 AE-CopyTransformMarker-CEP</strong></a>
+        <a href="https://github.com/CG-Bai/AE-CopyTransformMarker-CEP"><strong>AE-CopyTransformMarker-CEP</strong></a>
         &nbsp;
         <img src="https://img.shields.io/badge/JS-Adobe%20CEP-8B5CF6?style=flat&logo=javascript&logoColor=white" alt="JavaScript CEP" align="absmiddle" />
       </p>
@@ -67,7 +67,7 @@
     </td>
     <td width="50%" valign="top">
       <p>
-        <a href="https://github.com/CG-Bai/PrBinView"><strong>🎞️ PrBinView</strong></a>
+        <a href="https://github.com/CG-Bai/PrBinView"><strong>PrBinView</strong></a>
         &nbsp;
         <img src="https://img.shields.io/badge/JS-CEP%2012-A855F7?style=flat&logo=javascript&logoColor=white" alt="CEP 12" align="absmiddle" />
       </p>
@@ -87,7 +87,7 @@
   <tr>
     <td width="50%" valign="top">
       <p>
-        <a href="https://github.com/CG-Bai/Bai-JellyfinTheme"><strong>🍿 Bai-JellyfinTheme</strong></a>
+        <a href="https://github.com/CG-Bai/Bai-JellyfinTheme"><strong>Bai-JellyfinTheme</strong></a>
         &nbsp;
         <img src="https://img.shields.io/badge/CSS-Jellyfin-10B981?style=flat&logo=css&logoColor=white" alt="CSS" align="absmiddle" />
       </p>
@@ -95,7 +95,7 @@
     </td>
     <td width="50%" valign="top">
       <p>
-        <a href="https://github.com/CG-Bai/Loon-Plugins"><strong>🧩 Loon-Plugins</strong></a>
+        <a href="https://github.com/CG-Bai/Loon-Plugins"><strong>Loon-Plugins</strong></a>
         &nbsp;
         <img src="https://img.shields.io/badge/Config-Loon-06B6D4?style=flat" alt="Loon" align="absmiddle" />
       </p>
