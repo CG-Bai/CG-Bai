@@ -67,24 +67,27 @@
     <text x="66" y="47" fill="#334155" font-size="11" font-weight="600" letter-spacing="0.8" class="font-mono">CG / DCC PLUGIN DEVELOPER</text>
 
     <!-- Main Title -->
-    <text x="38" y="106" fill="url(#title-grad-l)" font-size="40" font-weight="800" letter-spacing="-0.5" class="font-sans">Hi, I'm Bai</text>
+    <text x="38" y="99" fill="url(#title-grad-l)" font-size="38" font-weight="800" letter-spacing="-0.5" class="font-sans">Hi, I'm Bai</text>
 
     <!-- Handle Pill -->
-    <rect x="260" y="79" width="92" height="28" rx="8" fill="#EEF2FF" stroke="#A5B4FC" stroke-width="1"/>
-    <text x="306" y="97" text-anchor="middle" fill="#4338CA" font-size="13" font-weight="600" class="font-mono">@CG-Bai</text>
+    <rect x="250" y="72" width="92" height="28" rx="8" fill="#EEF2FF" stroke="#A5B4FC" stroke-width="1"/>
+    <text x="296" y="90" text-anchor="middle" fill="#4338CA" font-size="13" font-weight="600" class="font-mono">@CG-Bai</text>
 
-    <!-- Subtitle -->
-    <text x="38" y="140" fill="#475569" font-size="14.5" font-weight="400" class="font-sans">
-      Building native plugins &amp; workflow tools for After Effects, Cinema 4D &amp; Premiere Pro
+    <!-- Subtitle (2 lines to stay cleanly clear of right timeline panel) -->
+    <text x="38" y="129" fill="#475569" font-size="13.5" font-weight="400" class="font-sans">
+      Building native plugins &amp; workflow tools
+    </text>
+    <text x="38" y="149" fill="#475569" font-size="13.5" font-weight="400" class="font-sans">
+      for After Effects, Cinema 4D &amp; Premiere Pro
     </text>
 
-    <!-- Terminal Joke Line -->
-    <rect x="38" y="162" width="442" height="36" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
-    <text x="52" y="185" fill="#D97706" font-size="12.5" font-weight="700" class="font-mono">❯</text>
-    <text x="68" y="185" fill="#0F172A" font-size="12" font-weight="600" class="font-mono">rust · c++ · cep</text>
-    <text x="193" y="185" fill="#CBD5E1" font-size="12" class="font-mono">|</text>
-    <text x="206" y="185" fill="#475569" font-size="12" class="font-sans">擅长各类软件安装与卸载 · 专注后期效率轮子</text>
-    <rect x="462" y="174" width="7" height="14" rx="1" fill="#4F46E5" class="cursor"/>
+    <!-- Terminal Line -->
+    <rect x="38" y="168" width="400" height="36" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="52" y="191" fill="#D97706" font-size="12.5" font-weight="700" class="font-mono">❯</text>
+    <text x="68" y="191" fill="#0F172A" font-size="12" font-weight="600" class="font-mono">rust · c++ · cep</text>
+    <text x="193" y="191" fill="#CBD5E1" font-size="12" class="font-mono">|</text>
+    <text x="206" y="191" fill="#475569" font-size="12" class="font-sans">后期设计与三维软件的效率插件制作</text>
+    <rect x="414" y="180" width="7" height="14" rx="1" fill="#4F46E5" class="cursor"/>
 
     <!-- Right Panel: Mini DCC Timeline -->
     <rect x="514" y="24" width="330" height="182" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
@@ -113,33 +116,34 @@
 
     <!-- Track 1: AE / Rust -->
     <text x="526" y="93" fill="#C2410C" font-size="10.5" font-weight="600" class="font-mono">AE · Rust</text>
-    <rect x="618" y="80" width="166" height="18" rx="4" fill="#FFEDD5" stroke="#FB923C" stroke-width="1"/>
-    <text x="626" y="92.5" fill="#9A3412" font-size="9.5" font-weight="600" class="font-mono">FXSearch-AE (AEGP)</text>
-    <rect x="646" y="86" width="6" height="6" transform="rotate(45 649 89)" fill="#EA580C"/>
-    <rect x="768" y="86" width="6" height="6" transform="rotate(45 771 89)" fill="#EA580C"/>
+    <rect x="616" y="80" width="174" height="18" rx="5" fill="#FFEDD5" stroke="#FB923C" stroke-width="1"/>
+    <rect x="623" y="86.5" width="5" height="5" transform="rotate(45 625.5 89)" fill="#EA580C"/>
+    <text x="635" y="92.5" fill="#9A3412" font-size="9.5" font-weight="600" class="font-mono">FXSearch-AE (AEGP)</text>
+    <rect x="776" y="86.5" width="5" height="5" transform="rotate(45 778.5 89)" fill="#EA580C"/>
 
     <!-- Track 2: C4D / C++ -->
     <line x1="514" y1="106" x2="844" y2="106" stroke="#F1F5F9" stroke-width="1"/>
     <text x="526" y="126" fill="#1D4ED8" font-size="10.5" font-weight="600" class="font-mono">C4D · C++</text>
-    <rect x="642" y="113" width="174" height="18" rx="4" fill="#DBEAFE" stroke="#60A5FA" stroke-width="1"/>
-    <text x="650" y="125.5" fill="#1E40AF" font-size="9.5" font-weight="600" class="font-mono">c4d-marking-menu</text>
-    <rect x="708" y="119" width="6" height="6" transform="rotate(45 711 122)" fill="#2563EB"/>
-    <rect x="798" y="119" width="6" height="6" transform="rotate(45 801 122)" fill="#2563EB"/>
+    <rect x="636" y="113" width="182" height="18" rx="5" fill="#DBEAFE" stroke="#60A5FA" stroke-width="1"/>
+    <rect x="643" y="119.5" width="5" height="5" transform="rotate(45 645.5 122)" fill="#2563EB"/>
+    <text x="655" y="125.5" fill="#1E40AF" font-size="9.5" font-weight="600" class="font-mono">c4d-marking-menu</text>
+    <rect x="804" y="119.5" width="5" height="5" transform="rotate(45 806.5 122)" fill="#2563EB"/>
 
     <!-- Track 3: Pr / AE CEP -->
     <line x1="514" y1="139" x2="844" y2="139" stroke="#F1F5F9" stroke-width="1"/>
     <text x="526" y="159" fill="#6D28D9" font-size="10.5" font-weight="600" class="font-mono">Pr/AE CEP</text>
-    <rect x="624" y="146" width="198" height="18" rx="4" fill="#F3E8FF" stroke="#C084FC" stroke-width="1"/>
-    <text x="632" y="158.5" fill="#5B21B6" font-size="9.5" font-weight="600" class="font-mono">PrBinView / Transform</text>
-    <rect x="668" y="152" width="6" height="6" transform="rotate(45 671 155)" fill="#7C3AED"/>
-    <rect x="752" y="152" width="6" height="6" transform="rotate(45 755 155)" fill="#7C3AED"/>
+    <rect x="616" y="146" width="214" height="18" rx="5" fill="#F3E8FF" stroke="#C084FC" stroke-width="1"/>
+    <rect x="623" y="152.5" width="5" height="5" transform="rotate(45 625.5 155)" fill="#7C3AED"/>
+    <text x="635" y="158.5" fill="#5B21B6" font-size="9.5" font-weight="600" class="font-mono">PrBinView / Transform</text>
+    <rect x="816" y="152.5" width="5" height="5" transform="rotate(45 818.5 155)" fill="#7C3AED"/>
 
     <!-- Track 4: UI / CSS -->
     <line x1="514" y1="172" x2="844" y2="172" stroke="#F1F5F9" stroke-width="1"/>
     <text x="526" y="192" fill="#047857" font-size="10.5" font-weight="600" class="font-mono">UI · CSS</text>
-    <rect x="656" y="179" width="150" height="18" rx="4" fill="#D1FAE5" stroke="#34D399" stroke-width="1"/>
-    <text x="664" y="191.5" fill="#065F46" font-size="9.5" font-weight="600" class="font-mono">Jellyfin / Loon</text>
-    <rect x="730" y="185" width="6" height="6" transform="rotate(45 733 188)" fill="#059669"/>
+    <rect x="646" y="179" width="166" height="18" rx="5" fill="#D1FAE5" stroke="#34D399" stroke-width="1"/>
+    <rect x="653" y="185.5" width="5" height="5" transform="rotate(45 655.5 188)" fill="#059669"/>
+    <text x="665" y="191.5" fill="#065F46" font-size="9.5" font-weight="600" class="font-mono">Jellyfin / Loon</text>
+    <rect x="798" y="185.5" width="5" height="5" transform="rotate(45 800.5 188)" fill="#059669"/>
 
     <!-- Animated Playhead -->
     <g class="playhead">
