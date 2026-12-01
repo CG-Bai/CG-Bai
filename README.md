@@ -6,12 +6,6 @@
   </picture>
 </div>
 
-###  About Me / 关于我
-
--  **After Effects 原生插件**：使用 **Rust + AEGP SDK** 构建极致流畅的效果搜索与批量应用工具
--  **Cinema 4D 视口插件**：使用 **C++ SDK** 打造符合三维操作直觉的右键标记菜单（支持 2023–2027）
--  **Adobe CEP 扩展面板**：面向 **Premiere Pro / After Effects** 的缩略图预览、属性/关键帧同步与标记对齐扩展
--  **日常顺手小工具**：给 **Jellyfin** 定制视觉主题，顺手维护自用 **Loon** 插件
 ---
 #### DCC Native &amp; CEP Plugins（后期与三维插件）
 
