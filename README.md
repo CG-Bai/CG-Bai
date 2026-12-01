@@ -106,7 +106,7 @@
 
 ---
 
-### 🧰 Tech &amp; DCC Stack / 技术栈与宿主生态
+### Tech &amp; DCC Stack / 技术栈与宿主生态
 
 <p>
   <strong>Languages</strong><br />
@@ -129,7 +129,6 @@
 
 ---
 
-### 🐍 Contribution Activity / 提交贪吃蛇
 
 <!--
   首次推送到 CG-Bai/CG-Bai 并在 GitHub Actions 运行 "Generate Contribution Snake" 后，
