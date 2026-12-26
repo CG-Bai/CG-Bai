@@ -137,13 +137,13 @@
     <text x="635" y="158.5" fill="#5B21B6" font-size="9.5" font-weight="600" class="font-mono">PrBinView / Transform</text>
     <rect x="816" y="152.5" width="5" height="5" transform="rotate(45 818.5 155)" fill="#7C3AED"/>
 
-    <!-- Track 4: UI / CSS -->
+    <!-- Track 4: Media / UI -->
     <line x1="514" y1="172" x2="844" y2="172" stroke="#F1F5F9" stroke-width="1"/>
-    <text x="526" y="192" fill="#047857" font-size="10.5" font-weight="600" class="font-mono">UI · CSS</text>
-    <rect x="646" y="179" width="166" height="18" rx="5" fill="#D1FAE5" stroke="#34D399" stroke-width="1"/>
-    <rect x="653" y="185.5" width="5" height="5" transform="rotate(45 655.5 188)" fill="#059669"/>
-    <text x="665" y="191.5" fill="#065F46" font-size="9.5" font-weight="600" class="font-mono">Jellyfin / Loon</text>
-    <rect x="798" y="185.5" width="5" height="5" transform="rotate(45 800.5 188)" fill="#059669"/>
+    <text x="526" y="192" fill="#047857" font-size="10.5" font-weight="600" class="font-mono">Media · UI</text>
+    <rect x="634" y="179" width="182" height="18" rx="5" fill="#D1FAE5" stroke="#34D399" stroke-width="1"/>
+    <rect x="641" y="185.5" width="5" height="5" transform="rotate(45 643.5 188)" fill="#059669"/>
+    <text x="653" y="191.5" fill="#065F46" font-size="9.5" font-weight="600" class="font-mono">Jellyfin / MusicTag</text>
+    <rect x="802" y="185.5" width="5" height="5" transform="rotate(45 804.5 188)" fill="#059669"/>
 
     <!-- Animated Playhead -->
     <g class="playhead">

@@ -82,11 +82,11 @@
     </td>
     <td width="50%" valign="top">
       <p>
-        <a href="https://github.com/CG-Bai/Loon-Plugins"><strong>Loon-Plugins</strong></a>
+        <a href="https://github.com/CG-Bai/music-tagger-docker"><strong>music-tagger-docker</strong></a>
         &nbsp;
-        <img src="https://img.shields.io/badge/Config-Loon-06B6D4?style=flat" alt="Loon" align="absmiddle" />
+        <img src="https://img.shields.io/badge/Docker-Music%20Tagger-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker Music Tagger" align="absmiddle" />
       </p>
-      <p>个人整理与维护的 Loon 自定义插件集合，专注日常规则与轻量工具增强。</p>
+      <p>基于 Docker 部署的音乐标签与元数据整理工具，方便批量刮削与维护本地音乐库信息。</p>
     </td>
   </tr>
 </table>
