@@ -82,9 +82,9 @@
     </td>
     <td width="50%" valign="top">
       <p>
-        <a href="https://github.com/CG-Bai/music-tagger-docker"><strong>music-tagger-docker</strong></a>
+        <a href="https://github.com/CG-Bai/music-tag-studio"><strong>music-tag-studio</strong></a>
         &nbsp;
-        <img src="https://img.shields.io/badge/Docker-Music%20Tagger-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker Music Tagger" align="absmiddle" />
+        <img src="https://img.shields.io/badge/Docker-Music%20Tag-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker Music Tag" align="absmiddle" />
       </p>
       <p>基于 Docker 部署的音乐标签与元数据整理工具，方便批量刮削与维护本地音乐库信息。</p>
     </td>
